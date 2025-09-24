@@ -1,0 +1,13 @@
+SPA- single page application
+
+npx create-react-app . -создать проект(точка означает что мы создаем проект именно в этой папке)
+
+npm start запуск приложения
+
+http://localhost:3000/- адрес локального сервера
+localhost:3000 -в любом браузере 
+
+CTR + C -остановка сервера(при наличии ошибок, потом заново перезапустить командой npm start)
+
+предоставить пользователю права доступа 
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
